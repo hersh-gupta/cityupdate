@@ -108,14 +108,14 @@
 
           <!-- Metrics info -->
           <div class="flex flex-col space-y-1 text-xs text-gray-500 lg:items-end">
-            <p>Metrics from Thursday, October 22, 2026</p>
+            <p>Metrics from Monday, November 02, 2026</p>
             <p>Generated from
               <a href="https://docs.anthropic.com/en/docs/about-claude/models"
                 class="font-mono text-optimistic-blue hover:text-blue-600 transition-colors">
                 Claude (claude-haiku-4-5-20251001)
               </a>
             </p>
-            <p>Page rendered Friday, October 23, 2026 1:47am ET</p>
+            <p>Page rendered Tuesday, November 03, 2026 2:39am ET</p>
           </div>
         </div>
       </div>
@@ -168,7 +168,7 @@
 
     <footer class="mt-12 flex justify-between items-center border-t border-gray-200 pt-6">
       
-      <a href="2026-10-19.html"
+      <a href="2026-10-22.html"
         class="inline-flex items-center px-4 py-2 text-sm font-medium text-optimistic-blue hover:text-blue-600 transition-colors rounded-lg hover:bg-blue-50">
         <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
@@ -192,11 +192,13 @@
 
   <script>
     const markdown = `
-Boston's municipal services show mixed performance across available metrics, with strong gains in public safety and constituent engagement offset by challenges in permitting efficiency.
+Boston's municipal services show mixed performance across key areas, with notable strengths in public safety and community engagement but significant challenges in permitting processes.
 
-Emergency services and crime prevention demonstrate notable improvement. Part 1 Crimes are down significantly - 48.4 incidents per week versus a historical average of 28, representing a 73% improvement. Stabbings show particularly strong performance at 1.30 times the historical average week-over-week, while shootings improved to 0.93 times the historical rate. Homicides showed substantial monthly improvement at nearly double the historical average, though quarterly data suggests recent softening. EMS response times averaged 6.55 minutes weekly against the 6-minute target, performing at 92% of goal. Fire response times achieved 81 of 100 calls within the 4-minute standard on a weekly basis, meeting 91% of the 90% target.
+Crime metrics demonstrate substantial improvement, with shootings down 54% compared to historical averages (0.43 incidents weekly vs. historical 0.92) and stabbings down 72% (0.43 weekly vs. historical 1.51). Part 1 crimes are also declining, running 92% above historical average performance for the week. Library usage remains exceptionally strong at 78% above historical averages (23,668 weekly users vs. 13,246 historical average). The 311 Call Center is performing well, answering 99% of calls within the 30-second target this week (4,768 of 5,055 calls), though this represents a slight decline from the daily performance of 104%.
 
-The 311 call center continues performing well above target, with 768 of 846 daily calls answered within 30 seconds (91% of the 95% target) and weekly performance reaching 101.5% of goal. Library usage remains exceptionally strong at 23,604 weekly users - 92% above historical averages. However, permit review processing represents a significant constraint, with only 21 of 38 daily reviews completed on-time (55% of the 100% target), indicating a systematic bottleneck in construction permitting. Constituent satisfaction surveys show subdued performance at 65% of the 4.0-point target quarterly. Several Public Works metrics including graffiti removal, pothole repair, missed trash inspection, streetlight repairs, and tree maintenance show insufficient data for scoring.
+Emergency response times require attention. EMS median response time for priority 1 calls averaged 6.38 minutes weekly against the 6-minute target, representing a 6% shortfall. BFD response times similarly underperform at 82% of the 90% on-time target for arriving within 4 minutes. Fire incidents remain elevated at 248 weekly compared to the 230 historical average. The 311 Constituent Experience Surveys show positive ratings (averaging 4.25 out of 5 over the quarter), though daily sample sizes appear limited.
+
+A critical concern is on-time permit reviews, achieving only 69% of the 100% target weekly (192 of 277 reviews completed within 30 days). This represents consistent underperformance across all available time periods. Multiple Public Works metrics—including graffiti removal, pothole repair, streetlight outages, signal repair, and tree maintenance—show no available data, suggesting potential data collection gaps that should be addressed.
       `;
 
     document.getElementById("content").innerHTML = marked.parse(markdown);
