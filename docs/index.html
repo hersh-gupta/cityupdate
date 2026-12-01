@@ -108,14 +108,14 @@
 
           <!-- Metrics info -->
           <div class="flex flex-col space-y-1 text-xs text-gray-500 lg:items-end">
-            <p>Metrics from Friday, November 13, 2026</p>
+            <p>Metrics from Tuesday, December 01, 2026</p>
             <p>Generated from
               <a href="https://docs.anthropic.com/en/docs/about-claude/models"
                 class="font-mono text-optimistic-blue hover:text-blue-600 transition-colors">
                 Claude (claude-haiku-4-5-20251001)
               </a>
             </p>
-            <p>Page rendered Saturday, November 14, 2026 2:25am ET</p>
+            <p>Page rendered Tuesday, December 01, 2026 12:04pm ET</p>
           </div>
         </div>
       </div>
@@ -168,7 +168,7 @@
 
     <footer class="mt-12 flex justify-between items-center border-t border-gray-200 pt-6">
       
-      <a href="2026-11-04.html"
+      <a href="2026-11-13.html"
         class="inline-flex items-center px-4 py-2 text-sm font-medium text-optimistic-blue hover:text-blue-600 transition-colors rounded-lg hover:bg-blue-50">
         <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
@@ -192,13 +192,11 @@
 
   <script>
     const markdown = `
-Boston's municipal performance shows mixed results across measured services, with strong emergency response capabilities and library engagement offset by challenges in permitting and some satisfaction metrics.
+Boston's municipal performance shows mixed results across available metrics, with strong performance in emergency response and public library usage offset by challenges in permitting and certain service areas.
 
-Emergency services demonstrate solid performance. EMS response times average 6.78 minutes daily against a 6-minute target, scoring 0.88. Fire incidents remain below historical averages at 227 daily incidents compared to a historical average of 212.6, though recent performance (0.94 daily score) shows a slight uptick. Crime metrics show meaningful improvement: shootings are down 58% this month compared to historical averages, stabbings are down 22% monthly, and broader Part 1 Crimes (excluding homicides, shootings, and stabbings) are down 30% this month. The 311 call center continues performing near target, with 918 of 985 calls answered within 30 seconds daily (93.2% against a 95% target).
+Library usage is performing exceptionally well, with 22,425 weekly users compared to a historical average of 11,812 - nearly 90% above baseline across all measured periods. The 311 Call Center is meeting expectations, with 845 of 854 daily calls answered within 30 seconds (exceeding the 95% target), though performance gradually declines over longer time periods to 94.4% of calls answered in the quarterly measure. Crime metrics show improvement, with shootings down 316% compared to historical averages this week, stabbings down 98% weekly, and broader Part 1 Crimes down 93% weekly compared to historical norms. Emergency services response times are slightly below target - EMS achieved a median response time of 6.34 minutes weekly against the 6-minute target, while Boston Fire Department responded to 1,173 of 1,347 priority calls within four minutes weekly (87.1% vs. the 90% target).
 
-Library usage significantly exceeds historical patterns, with 23,791 weekly users compared to a historical average of 12,560 (89% above average). The 311 Constituent Experience Survey achieved a 4.0 rating monthly and 4.25 quarterly, meeting targets.
-
-Notable concerns include permit review processing, where only 34 of 43 daily reviews were completed on-time (79% of target), with performance declining at longer time scales - just 689 of 1,006 monthly reviews were timely. Constituent satisfaction surveys show lower performance at 0.67 quarterly, suggesting gaps between service delivery and resident expectations. Several Public Works metrics (graffiti removal, pothole repair, missed trash inspection, streetlight repair) lack current data, limiting visibility into these service areas.
+However, significant concerns exist in permitting and constituent satisfaction. On-Time Permit Reviews scored only 0.74 weekly, with just 125 of 169 reviews completed within 30 days (73.9% vs. the 100% target), declining further to 70.4% quarterly. Constituent Satisfaction Surveys show declining performance, with ratings dropping to 3.11 out of 5 points quarterly (77.8% of the 4-point target). Multiple service areas including pothole repair, missed trash inspection, streetlight repairs, sign installation, parks maintenance, tree maintenance, and code enforcement lack recent data, preventing assessment of these critical public works functions.
       `;
 
     document.getElementById("content").innerHTML = marked.parse(markdown);
