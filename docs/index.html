@@ -108,14 +108,14 @@
 
           <!-- Metrics info -->
           <div class="flex flex-col space-y-1 text-xs text-gray-500 lg:items-end">
-            <p>Metrics from Tuesday, December 01, 2026</p>
+            <p>Metrics from Wednesday, December 02, 2026</p>
             <p>Generated from
               <a href="https://docs.anthropic.com/en/docs/about-claude/models"
                 class="font-mono text-optimistic-blue hover:text-blue-600 transition-colors">
                 Claude (claude-haiku-4-5-20251001)
               </a>
             </p>
-            <p>Page rendered Tuesday, December 01, 2026 12:04pm ET</p>
+            <p>Page rendered Wednesday, December 02, 2026 5:26pm ET</p>
           </div>
         </div>
       </div>
@@ -168,7 +168,7 @@
 
     <footer class="mt-12 flex justify-between items-center border-t border-gray-200 pt-6">
       
-      <a href="2026-11-13.html"
+      <a href="2026-12-01.html"
         class="inline-flex items-center px-4 py-2 text-sm font-medium text-optimistic-blue hover:text-blue-600 transition-colors rounded-lg hover:bg-blue-50">
         <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
@@ -192,11 +192,13 @@
 
   <script>
     const markdown = `
-Boston's municipal performance shows mixed results across available metrics, with strong performance in emergency response and public library usage offset by challenges in permitting and certain service areas.
+Boston's municipal services show strong performance in emergency response and constituent satisfaction, but significant challenges persist in permit processing and several public works functions.
 
-Library usage is performing exceptionally well, with 22,425 weekly users compared to a historical average of 11,812 - nearly 90% above baseline across all measured periods. The 311 Call Center is meeting expectations, with 845 of 854 daily calls answered within 30 seconds (exceeding the 95% target), though performance gradually declines over longer time periods to 94.4% of calls answered in the quarterly measure. Crime metrics show improvement, with shootings down 316% compared to historical averages this week, stabbings down 98% weekly, and broader Part 1 Crimes down 93% weekly compared to historical norms. Emergency services response times are slightly below target - EMS achieved a median response time of 6.34 minutes weekly against the 6-minute target, while Boston Fire Department responded to 1,173 of 1,347 priority calls within four minutes weekly (87.1% vs. the 90% target).
+Emergency services demonstrate solid performance. Boston Fire incidents remain 17.6% below the historical average (250 today vs. 189 historical average), and EMS response time is tracking well, with a 6.22-minute median response against the 6-minute target. Fire response continues to meet performance standards, with 87% of responses arriving within 4 minutes this week (1,379 of 1,585 calls). Crime metrics show meaningful improvements: shootings are down 39% compared to historical rates this quarter, stabbings down 32%, and Part 1 crimes down 20% over the same period.
 
-However, significant concerns exist in permitting and constituent satisfaction. On-Time Permit Reviews scored only 0.74 weekly, with just 125 of 169 reviews completed within 30 days (73.9% vs. the 100% target), declining further to 70.4% quarterly. Constituent Satisfaction Surveys show declining performance, with ratings dropping to 3.11 out of 5 points quarterly (77.8% of the 4-point target). Multiple service areas including pothole repair, missed trash inspection, streetlight repairs, sign installation, parks maintenance, tree maintenance, and code enforcement lack recent data, preventing assessment of these critical public works functions.
+Constituent services are meeting expectations. The 311 Call Center successfully answered 92.8% of calls within 30 seconds today (747 of 805 calls), exceeding the 95% target, with consistent weekly performance at 100.4% of target. Constituent experience surveys are performing well, averaging 4.5 out of 5 stars this month. Library usage remains robust at 1.92 times the historical average this month, with approximately 23,729 weekly active users.
+
+However, permit review processing represents a critical gap. Only 50% of construction permit reviews were completed on-time today (17 of 34 permits), well below the 100% target. This performance has deteriorated only slightly over longer periods but remains persistently low, with the quarterly rate at 70% on-time completion. Multiple public works services show no recent data collection (pothole repair, missed trash inspection, streetlight repairs, sign installation, tree maintenance, graffiti removal, signal repair, parks maintenance, and code enforcement), limiting visibility into these critical operational areas.
       `;
 
     document.getElementById("content").innerHTML = marked.parse(markdown);
