@@ -108,14 +108,14 @@
 
           <!-- Metrics info -->
           <div class="flex flex-col space-y-1 text-xs text-gray-500 lg:items-end">
-            <p>Metrics from Wednesday, December 02, 2026</p>
+            <p>Metrics from Thursday, December 03, 2026</p>
             <p>Generated from
               <a href="https://docs.anthropic.com/en/docs/about-claude/models"
                 class="font-mono text-optimistic-blue hover:text-blue-600 transition-colors">
                 Claude (claude-haiku-4-5-20251001)
               </a>
             </p>
-            <p>Page rendered Wednesday, December 02, 2026 5:26pm ET</p>
+            <p>Page rendered Thursday, December 03, 2026 8:47pm ET</p>
           </div>
         </div>
       </div>
@@ -168,7 +168,7 @@
 
     <footer class="mt-12 flex justify-between items-center border-t border-gray-200 pt-6">
       
-      <a href="2026-12-01.html"
+      <a href="2026-12-02.html"
         class="inline-flex items-center px-4 py-2 text-sm font-medium text-optimistic-blue hover:text-blue-600 transition-colors rounded-lg hover:bg-blue-50">
         <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
@@ -192,13 +192,11 @@
 
   <script>
     const markdown = `
-Boston's municipal services show strong performance in emergency response and constituent satisfaction, but significant challenges persist in permit processing and several public works functions.
+Boston's municipal services show mixed performance this reporting period. The city is excelling in emergency response and crime prevention, while facing challenges in permit processing and several key on-time service metrics.
 
-Emergency services demonstrate solid performance. Boston Fire incidents remain 17.6% below the historical average (250 today vs. 189 historical average), and EMS response time is tracking well, with a 6.22-minute median response against the 6-minute target. Fire response continues to meet performance standards, with 87% of responses arriving within 4 minutes this week (1,379 of 1,585 calls). Crime metrics show meaningful improvements: shootings are down 39% compared to historical rates this quarter, stabbings down 32%, and Part 1 crimes down 20% over the same period.
+Emergency services and public safety represent the strongest performance areas. The 311 Call Center answered 721 of 764 daily calls within the 30-second target (94.3%), maintaining near-target performance across all time periods. Crime metrics show notable improvement: shootings are down 39% compared to historical averages (weekly), stabbings are down 10% (weekly), and Part 1 Crimes excluding homicides are down 20% (weekly). Homicides showed significant improvement in the quarterly view, with a score of 2.28 indicating substantially fewer incidents than historical norms. BFD Response Time achieved 87% of calls arriving within four minutes (weekly), slightly above the 90% target. However, fire incidents remain elevated at 231 average incidents weekly compared to 189 historically, and EMS median response time is 6.34 minutes (weekly), exceeding the 6-minute target.
 
-Constituent services are meeting expectations. The 311 Call Center successfully answered 92.8% of calls within 30 seconds today (747 of 805 calls), exceeding the 95% target, with consistent weekly performance at 100.4% of target. Constituent experience surveys are performing well, averaging 4.5 out of 5 stars this month. Library usage remains robust at 1.92 times the historical average this month, with approximately 23,729 weekly active users.
-
-However, permit review processing represents a critical gap. Only 50% of construction permit reviews were completed on-time today (17 of 34 permits), well below the 100% target. This performance has deteriorated only slightly over longer periods but remains persistently low, with the quarterly rate at 70% on-time completion. Multiple public works services show no recent data collection (pothole repair, missed trash inspection, streetlight repairs, sign installation, tree maintenance, graffiti removal, signal repair, parks maintenance, and code enforcement), limiting visibility into these critical operational areas.
+Library usage continues strong at 22,425 weekly users, nearly double the historical average of 11,812. However, significant service gaps exist elsewhere. On-Time Permit Reviews are severely underperforming at 74% completion within 30 days (weekly), well below the 100% target. Constituent Satisfaction Surveys show declining performance at 3.73 out of 5 (daily), falling short of the 4.0 target. Multiple critical Public Works metrics - including pothole repairs, graffiti removal, streetlight outages, missed trash inspections, and tree maintenance - show no available data, indicating these services lack current measurement capability.
       `;
 
     document.getElementById("content").innerHTML = marked.parse(markdown);
