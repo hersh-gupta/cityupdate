@@ -108,14 +108,14 @@
 
           <!-- Metrics info -->
           <div class="flex flex-col space-y-1 text-xs text-gray-500 lg:items-end">
-            <p>Metrics from Monday, December 07, 2026</p>
+            <p>Metrics from Tuesday, December 08, 2026</p>
             <p>Generated from
               <a href="https://docs.anthropic.com/en/docs/about-claude/models"
                 class="font-mono text-optimistic-blue hover:text-blue-600 transition-colors">
                 Claude (claude-haiku-4-5-20251001)
               </a>
             </p>
-            <p>Page rendered Tuesday, December 08, 2026 6:41am ET</p>
+            <p>Page rendered Wednesday, December 09, 2026 7:23am ET</p>
           </div>
         </div>
       </div>
@@ -168,7 +168,7 @@
 
     <footer class="mt-12 flex justify-between items-center border-t border-gray-200 pt-6">
       
-      <a href="2026-12-03.html"
+      <a href="2026-12-07.html"
         class="inline-flex items-center px-4 py-2 text-sm font-medium text-optimistic-blue hover:text-blue-600 transition-colors rounded-lg hover:bg-blue-50">
         <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
@@ -192,13 +192,9 @@
 
   <script>
     const markdown = `
-Boston's municipal services are showing mixed performance, with strong results in emergency response and public engagement offset by challenges in permit processing and constituent satisfaction.
+Boston's municipal services show mixed performance across measured metrics. The 311 call center is performing solidly, with 856 of 888 calls answered within 30 seconds today (96.4% against a 95% target), maintaining consistent performance across longer time periods. Library usage remains notably strong at 24,342 weekly users compared to a historical average of 12,695, representing 91% above typical engagement levels. Crime metrics show improvement in several categories - shootings are down 67% compared to historical averages for the week, stabbings are down 53%, and Part 1 crimes (excluding homicides) are down 29% for the week relative to historical comparison points.
 
-Emergency services and public safety demonstrate solid execution. EMS response times continue to meet targets, with median responses of 6.48 minutes today and 6.45 minutes this week against the 6-minute goal. The Boston Fire Department responded to 212 incidents today (matching historical averages) and achieved 82.6% compliance with the 4-minute response time target this week. Crime metrics show improvement, with shootings down 55% this week relative to historical averages and stabbings down 76% - reflecting meaningful progress on violent crime reduction.
-
-Library usage remains exceptionally strong at 24,631 weekly users compared to a historical average of 12,695, representing 94% above typical engagement. The 311 call center handled 328 of 363 calls within the 30-second target today (90.4%), with weekly performance reaching 95.9% of the 95% target.
-
-However, significant concerns emerge in permit processing and satisfaction metrics. Only 59% of permit reviews were completed on-time this week against the 100% target, with cumulative quarterly performance at just 70%. Constituent satisfaction surveys lag notably, with daily ratings at 2.3 out of 5 and quarterly averages at 2.8 out of 5 - both substantially below the 4.0 target. The 311 Constituent Experience Surveys show quarterly performance at 4.1 out of 5, slightly exceeding the 4.0 target.
+However, several services are struggling. EMS response times have degraded significantly, with today's median response of 8.1 minutes falling well short of the 6-minute target - a 35% shortfall. Permit review processing is notably behind, with only 41 of 65 permits (63%) completed on-time today against a 100% target. Boston Fire response times are also lagging, meeting the 4-minute target only 81% of the time this week (1,429 of 1,758 responses). Constituent satisfaction surveys show weak performance at 0.78 out of 5 for the month, significantly below the 4-point target. BFD incidents remain elevated today at 306 incidents compared to a historical average of 212, though this represents expected daily volatility in emergency response volumes.
       `;
 
     document.getElementById("content").innerHTML = marked.parse(markdown);
