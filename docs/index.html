@@ -108,14 +108,14 @@
 
           <!-- Metrics info -->
           <div class="flex flex-col space-y-1 text-xs text-gray-500 lg:items-end">
-            <p>Metrics from Friday, December 11, 2026</p>
+            <p>Metrics from Saturday, December 12, 2026</p>
             <p>Generated from
               <a href="https://docs.anthropic.com/en/docs/about-claude/models"
                 class="font-mono text-optimistic-blue hover:text-blue-600 transition-colors">
                 Claude (claude-haiku-4-5-20251001)
               </a>
             </p>
-            <p>Page rendered Friday, December 11, 2026 11:07am ET</p>
+            <p>Page rendered Saturday, December 12, 2026 10:24am ET</p>
           </div>
         </div>
       </div>
@@ -168,7 +168,7 @@
 
     <footer class="mt-12 flex justify-between items-center border-t border-gray-200 pt-6">
       
-      <a href="2026-12-08.html"
+      <a href="2026-12-11.html"
         class="inline-flex items-center px-4 py-2 text-sm font-medium text-optimistic-blue hover:text-blue-600 transition-colors rounded-lg hover:bg-blue-50">
         <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
@@ -192,11 +192,13 @@
 
   <script>
     const markdown = `
-Boston's municipal performance shows strong service delivery in emergency response and constituent services, though data limitations affect several public works metrics. Library usage significantly exceeds historical patterns with 24,342 weekly users compared to a historical average of 12,696 - a 92% increase. The 311 call center performed exceptionally, answering 738 of 760 daily calls within the 30-second target (97%), exceeding the 95% goal. Crime metrics improved substantially: shootings decreased 67% relative to historical averages on a weekly basis, stabbings declined 68% weekly, and Part 1 crimes dropped 13% quarterly compared to historical norms.
+Boston's municipal services are showing mixed performance this week, with some areas of strength offsetting notable challenges. Emergency response and constituent services are generally meeting expectations, while permit processing remains significantly delayed.
 
-Emergency response times show minor challenges. EMS response times averaged 6.48 minutes daily against a 6-minute target, representing a 92.5% achievement rate. BFD response times met 81% of the 90% weekly target for 4-minute arrivals. Boston Fire incidents (212 daily) remain slightly elevated relative to the 243-incident historical average, scoring 87% of benchmark.
+**Strong Performers:** The 311 Call Center is exceeding targets, with 646 of 658 calls answered within 30 seconds today (98.2% against the 95% target). Library usage continues to outperform historical averages substantially - this week saw 24,342 weekly users compared to a historical average of 12,696, nearly doubling typical engagement. Crime metrics show improvement across violent offenses: shootings are down 67% compared to historical averages this week, stabbings are down 68%, and broader Part 1 Crimes are down 13% compared to historical patterns.
 
-Permit review processing lags significantly, with only 32 of 68 daily permits (47%) completed within the 30-day target. This extends to the monthly level where 678 of 962 reviews (70%) meet the on-time standard. Constituent satisfaction surveys show mixed results, averaging 2 out of 5 stars daily (50% of target) but improving to 3.1 out of 5 monthly (78% of target). Multiple public works metrics - including pothole repair, missed trash inspection, streetlight repairs, and tree maintenance - lack current data for analysis.
+**Areas of Concern:** Permit review processing is significantly underperforming, with only 167 of 252 permits reviewed on-time this week (66% of the 100% target). EMS response times have slowed to a median of 6.45 minutes against a 6-minute target, representing a 7.7% gap. Boston Fire response times are tracking close to but slightly below their 90% on-time target at 90.3% this week. Constituent satisfaction surveys show weak performance, with ratings averaging 3.4 out of 5 (down from the 4.0 target) over the month.
+
+Multiple Public Works and Transportation metrics lack recent data, preventing full assessment of graffiti removal, pothole repairs, streetlight maintenance, and traffic signal repairs. This data gap should be addressed for comprehensive performance visibility.
       `;
 
     document.getElementById("content").innerHTML = marked.parse(markdown);
