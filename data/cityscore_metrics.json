@@ -1,8 +1,327 @@
 {
+  "LIBRARY USERS": {
+    "title": "Library Users",
+    "definition": "If you use your library card to access a service through the Boston Public Library, such as to use a computer or to check out a book or e-book, you are considered an active library user. We want the number of active library users to increase.",
+    "calculated_at": "2026-12-23T04:30:55",
+    "target": null,
+    "metric_logic": "current_average / historical_average ",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": null,
+        "denominator": 12173.4444444444
+      },
+      "week": {
+        "score": 1.86893928626845,
+        "numerator": 22751.4285714286,
+        "denominator": 12173.4444444444
+      },
+      "month": {
+        "score": 1.91546090868648,
+        "numerator": 23728.9,
+        "denominator": 12388.0888888889
+      },
+      "quarter": {
+        "score": 1.88341979568853,
+        "numerator": 23670.1868131868,
+        "denominator": 12567.6638141809
+      }
+    }
+  },
+  "BFD INCIDENTS": {
+    "title": "Boston Fire Incidents",
+    "definition": "An \"incident\" is an occurrence that requires action or support by emergency services (Boston Fire Department) to prevent or minimize loss of life or damage to property. A CityScore greater than 1 indicates a decrease in Boston Fire incidents relative to the historical average.",
+    "calculated_at": "2026-12-23T04:30:55",
+    "target": null,
+    "metric_logic": "historical_average / current_average",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": 212.298701298701,
+        "denominator": null
+      },
+      "week": {
+        "score": 0.885104770155396,
+        "numerator": 212.298701298701,
+        "denominator": 239.857142857143
+      },
+      "month": {
+        "score": 0.866822641314323,
+        "numerator": 203.212121212121,
+        "denominator": 234.433333333333
+      },
+      "quarter": {
+        "score": 0.885986424437639,
+        "numerator": 217.631368631369,
+        "denominator": 245.637362637363
+      }
+    }
+  },
+  "311 CALL CENTER PERFORMANCE": {
+    "title": "311 Call Center Performance",
+    "definition": "The 311 call center is the City's constituent service center, staffed by highly-trained representatives ready to help you with requests for non-emergency City services and information. We aim to have our live agents answer 311 calls within 30 seconds at least 95% of the time.",
+    "calculated_at": "2026-12-23T04:30:55",
+    "target": 0.95,
+    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
+    "scores": {
+      "day": {
+        "score": 1.0073571024335,
+        "numerator": 623,
+        "denominator": 651
+      },
+      "week": {
+        "score": 0.991922373501321,
+        "numerator": 3905,
+        "denominator": 4144
+      },
+      "month": {
+        "score": 0.999273962319875,
+        "numerator": 20301,
+        "denominator": 21385
+      },
+      "quarter": {
+        "score": 0.987422552806383,
+        "numerator": 64537,
+        "denominator": 68799
+      }
+    }
+  },
+  "311 CONSTITUENT EXPERIENCE SURVEYS": {
+    "title": "311 Constituent Experience Surveys",
+    "definition": "If you provide an email address when making a 311 request, you will be notified when your case is closed and asked to rate your experience. We aim to receive positive feedback on our constituent experience surveys.",
+    "calculated_at": "2026-12-23T04:30:55",
+    "target": 4.0,
+    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "week": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "month": {
+        "score": 1.125,
+        "numerator": 9,
+        "denominator": 2
+      },
+      "quarter": {
+        "score": 1.03333333333333,
+        "numerator": 62,
+        "denominator": 15
+      }
+    }
+  },
+  "EMS RESPONSE TIME": {
+    "title": "EMS Response Time",
+    "definition": "When you call 911 to report a life-threatening illness or injury it triggers a priority 1 EMS response. We aim for a median EMS response time of 6 minutes or less for priority 1 responses.",
+    "calculated_at": "2026-12-23T04:30:56",
+    "target": 6.0,
+    "metric_logic": "target / median",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": 6,
+        "denominator": null
+      },
+      "week": {
+        "score": 0.888888888888889,
+        "numerator": 6,
+        "denominator": 6.75
+      },
+      "month": {
+        "score": 0.907944514501892,
+        "numerator": 6,
+        "denominator": 6.60833333333333
+      },
+      "quarter": {
+        "score": 0.906801007556675,
+        "numerator": 6,
+        "denominator": 6.61666666666667
+      }
+    }
+  },
+  "BPS ATTENDANCE": {
+    "title": "Boston Public Schools Attendance",
+    "definition": "We aim for at least 95% of enrolled students to be in attendance every day across all Boston Public Schools during the school year.",
+    "calculated_at": "2026-12-23T04:30:56",
+    "target": 0.95,
+    "metric_logic": "average(sum(numerator_value)/sum(denominator_value))/target",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "week": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "month": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "quarter": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      }
+    }
+  },
+  "BFD RESPONSE TIME": {
+    "title": "Boston Fire Response Time",
+    "definition": "When you call 911 to report an incident and Boston Fire is dispatched, we aim for the first fire truck to arrive on scene in four minutes or less from the time they leave the station at least 90% of the time.",
+    "calculated_at": "2026-12-23T04:30:56",
+    "target": 0.9,
+    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "week": {
+        "score": 0.894758394758395,
+        "numerator": 1311,
+        "denominator": 1628
+      },
+      "month": {
+        "score": 0.928006066638229,
+        "numerator": 5874,
+        "denominator": 7033
+      },
+      "quarter": {
+        "score": 0.915888316022815,
+        "numerator": 18386,
+        "denominator": 22305
+      }
+    }
+  },
+  "HOMICIDES (TREND)": {
+    "title": "Homicides",
+    "definition": "The killing of one person by another. A CityScore greater than 1 indicates a decrease in homicides relative to the historical average.",
+    "calculated_at": "2026-12-23T04:30:57",
+    "target": null,
+    "metric_logic": "historical_average / current_average",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": 0.0952380952380952,
+        "denominator": null
+      },
+      "week": {
+        "score": null,
+        "numerator": 0.0952380952380952,
+        "denominator": null
+      },
+      "month": {
+        "score": 2.91666666666667,
+        "numerator": 0.0972222222222222,
+        "denominator": 0.0333333333333333
+      },
+      "quarter": {
+        "score": 1.90277777777778,
+        "numerator": 0.125457875457875,
+        "denominator": 0.0659340659340659
+      }
+    }
+  },
+  "SHOOTINGS (TREND)": {
+    "title": "Shootings",
+    "definition": "Assault and battery (non-fatal) with a firearm. A CityScore greater than 1 indicates a decrease in shootings relative to the historical average.",
+    "calculated_at": "2026-12-23T04:30:57",
+    "target": null,
+    "metric_logic": "historical_average / current_average",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": 0.904761904761905,
+        "denominator": null
+      },
+      "week": {
+        "score": 2.11111111111111,
+        "numerator": 0.904761904761905,
+        "denominator": 0.428571428571429
+      },
+      "month": {
+        "score": 1.21759259259259,
+        "numerator": 0.730555555555556,
+        "denominator": 0.6
+      },
+      "quarter": {
+        "score": 1.45909090909091,
+        "numerator": 0.881868131868132,
+        "denominator": 0.604395604395604
+      }
+    }
+  },
+  "STABBINGS (TREND)": {
+    "title": "Stabbings",
+    "definition": "Assault and battery (non-fatal) with a knife. A CityScore greater than 1 indicates a decrease in stabbings relative to the historical average.",
+    "calculated_at": "2026-12-23T04:30:57",
+    "target": null,
+    "metric_logic": "historical_average / current_average",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": 0.880952380952381,
+        "denominator": null
+      },
+      "week": {
+        "score": 1.54166666666667,
+        "numerator": 0.880952380952381,
+        "denominator": 0.571428571428571
+      },
+      "month": {
+        "score": 1.26262626262626,
+        "numerator": 1.38888888888889,
+        "denominator": 1.1
+      },
+      "quarter": {
+        "score": 1.26987767584098,
+        "numerator": 1.52106227106227,
+        "denominator": 1.1978021978022
+      }
+    }
+  },
+  "PART 1 CRIMES": {
+    "title": "Part 1 Crimes",
+    "definition": "Index crimes reported to the FBI for serious offenses, including aggravated assault, forcible rape, murder, robbery, arson, burglary, larceny-theft, and motor vehicle theft. In CityScore this metric excludes homicides, shootings and stabbings. A CityScore greater than 1 indicates a decrease in Part 1 Crimes relative to the historical average.",
+    "calculated_at": "2026-12-23T04:30:57",
+    "target": null,
+    "metric_logic": "historical_average / current_average",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": 47.3809523809524,
+        "denominator": null
+      },
+      "week": {
+        "score": 1.85288640595903,
+        "numerator": 47.3809523809524,
+        "denominator": 25.5714285714286
+      },
+      "month": {
+        "score": 1.15918712955123,
+        "numerator": 45.6333333333333,
+        "denominator": 39.3666666666667
+      },
+      "quarter": {
+        "score": 1.19175843853523,
+        "numerator": 48.757326007326,
+        "denominator": 40.9120879120879
+      }
+    }
+  },
   "GRAFFITI ON-TIME %": {
     "title": "Graffiti Removal On-Time %",
     "definition": "The removal of graffiti on private property as requested by Boston residents and approved by property owners. We aim to remove at least 80% of this graffiti reported through 311 within 45 business days.",
-    "calculated_at": "2026-12-22T05:15:52",
+    "calculated_at": "2026-12-23T04:30:58",
     "target": 0.8,
     "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
     "scores": {
@@ -31,7 +350,7 @@
   "POTHOLE ON-TIME %": {
     "title": "Pothole Repair On-Time %",
     "definition": "The Public Works Department repairs potholes to increase safety and reduce vehicular damage. We aim to repair at least 80% of potholes reported through 311 within one business day.",
-    "calculated_at": "2026-12-22T05:15:52",
+    "calculated_at": "2026-12-23T04:30:58",
     "target": 0.8,
     "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
     "scores": {
@@ -57,184 +376,39 @@
       }
     }
   },
-  "311 CONSTITUENT EXPERIENCE SURVEYS": {
-    "title": "311 Constituent Experience Surveys",
-    "definition": "If you provide an email address when making a 311 request, you will be notified when your case is closed and asked to rate your experience. We aim to receive positive feedback on our constituent experience surveys.",
-    "calculated_at": "2026-12-22T05:15:48",
-    "target": 4.0,
-    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "week": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "month": {
-        "score": 1.125,
-        "numerator": 9,
-        "denominator": 2
-      },
-      "quarter": {
-        "score": 1.03333333333333,
-        "numerator": 62,
-        "denominator": 15
-      }
-    }
-  },
-  "BFD INCIDENTS": {
-    "title": "Boston Fire Incidents",
-    "definition": "An \"incident\" is an occurrence that requires action or support by emergency services (Boston Fire Department) to prevent or minimize loss of life or damage to property. A CityScore greater than 1 indicates a decrease in Boston Fire incidents relative to the historical average.",
-    "calculated_at": "2026-12-22T05:15:48",
-    "target": null,
-    "metric_logic": "historical_average / current_average",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": 212.298701298701,
-        "denominator": null
-      },
-      "week": {
-        "score": 0.885632246180518,
-        "numerator": 212.298701298701,
-        "denominator": 239.714285714286
-      },
-      "month": {
-        "score": 0.866822641314323,
-        "numerator": 203.212121212121,
-        "denominator": 234.433333333333
-      },
-      "quarter": {
-        "score": 0.885986424437639,
-        "numerator": 217.631368631369,
-        "denominator": 245.637362637363
-      }
-    }
-  },
-  "EMS RESPONSE TIME": {
-    "title": "EMS Response Time",
-    "definition": "When you call 911 to report a life-threatening illness or injury it triggers a priority 1 EMS response. We aim for a median EMS response time of 6 minutes or less for priority 1 responses.",
-    "calculated_at": "2026-12-22T05:15:50",
-    "target": 6.0,
-    "metric_logic": "target / median",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": 6,
-        "denominator": null
-      },
-      "week": {
-        "score": 0.888888888888889,
-        "numerator": 6,
-        "denominator": 6.75
-      },
-      "month": {
-        "score": 0.907944514501892,
-        "numerator": 6,
-        "denominator": 6.60833333333333
-      },
-      "quarter": {
-        "score": 0.906801007556675,
-        "numerator": 6,
-        "denominator": 6.61666666666667
-      }
-    }
-  },
-  "BFD RESPONSE TIME": {
-    "title": "Boston Fire Response Time",
-    "definition": "When you call 911 to report an incident and Boston Fire is dispatched, we aim for the first fire truck to arrive on scene in four minutes or less from the time they leave the station at least 90% of the time.",
-    "calculated_at": "2026-12-22T05:15:50",
-    "target": 0.9,
-    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "week": {
-        "score": 0.900576368876081,
-        "numerator": 1125,
-        "denominator": 1388
-      },
-      "month": {
-        "score": 0.928006066638229,
-        "numerator": 5874,
-        "denominator": 7033
-      },
-      "quarter": {
-        "score": 0.915888316022815,
-        "numerator": 18386,
-        "denominator": 22305
-      }
-    }
-  },
-  "HOMICIDES (TREND)": {
-    "title": "Homicides",
-    "definition": "The killing of one person by another. A CityScore greater than 1 indicates a decrease in homicides relative to the historical average.",
-    "calculated_at": "2026-12-22T05:15:51",
-    "target": null,
-    "metric_logic": "historical_average / current_average",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": 0.0952380952380952,
-        "denominator": null
-      },
-      "week": {
-        "score": null,
-        "numerator": 0.0952380952380952,
-        "denominator": null
-      },
-      "month": {
-        "score": 2.91666666666667,
-        "numerator": 0.0972222222222222,
-        "denominator": 0.0333333333333333
-      },
-      "quarter": {
-        "score": 1.90277777777778,
-        "numerator": 0.125457875457875,
-        "denominator": 0.0659340659340659
-      }
-    }
-  },
-  "STABBINGS (TREND)": {
-    "title": "Stabbings",
-    "definition": "Assault and battery (non-fatal) with a knife. A CityScore greater than 1 indicates a decrease in stabbings relative to the historical average.",
-    "calculated_at": "2026-12-22T05:15:51",
-    "target": null,
-    "metric_logic": "historical_average / current_average",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": 0.880952380952381,
-        "denominator": null
-      },
-      "week": {
-        "score": 2.05555555555556,
-        "numerator": 0.880952380952381,
-        "denominator": 0.428571428571429
-      },
-      "month": {
-        "score": 1.26262626262626,
-        "numerator": 1.38888888888889,
-        "denominator": 1.1
-      },
-      "quarter": {
-        "score": 1.26987767584098,
-        "numerator": 1.52106227106227,
-        "denominator": 1.1978021978022
-      }
-    }
-  },
   "MISSED TRASH ON-TIME %": {
     "title": "Missed Trash On-Time %",
     "definition": "If your trash or recycling was put out on time but was not picked up, the Public Works Department will send a crew to inspect. We aim to inspect at least 80% of missed trash reported through 311 within 1 business day.",
-    "calculated_at": "2026-12-22T05:15:52",
+    "calculated_at": "2026-12-23T04:30:58",
+    "target": 0.8,
+    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "week": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "month": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "quarter": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      }
+    }
+  },
+  "STREETLIGHT ON-TIME %": {
+    "title": "Streetlight Outages On-Time %",
+    "definition": "The Public Works Department is tasked with repairing broken or malfunctioning streetlights. We aim to repair at least 80% of streetlight outages reported through 311 within 10 business days.",
+    "calculated_at": "2026-12-23T04:30:58",
     "target": 0.8,
     "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
     "scores": {
@@ -263,268 +437,7 @@
   "SIGNAL REPAIR ON-TIME %": {
     "title": "Signal Repair On-Time %",
     "definition": "The Transportation Department is responsible for repairing broken or malfunctioning traffic signals. We aim to repair at least 80% of traffic signal outages reported through 311 within 24 hours.",
-    "calculated_at": "2026-12-22T05:15:53",
-    "target": 0.8,
-    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "week": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "month": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "quarter": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      }
-    }
-  },
-  "PARKS MAINTENANCE ON-TIME %": {
-    "title": "Parks Maintenance On-Time %",
-    "definition": "The primary tasks of parks maintenance include trash removal, grass cutting, field lining, and maintenance of fencing, benches, play equipment, irrigation; as well as graffiti removal. We aim to address at least 80% of park lighting requests within seven business days and all other parks maintenance requests within five business days.",
-    "calculated_at": "2026-12-22T05:15:53",
-    "target": 0.8,
-    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "week": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "month": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "quarter": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      }
-    }
-  },
-  "CODE ENFORCEMENT ON-TIME %": {
-    "title": "Code Enforcement On-Time %",
-    "definition": "Public Works Code Enforcement Officers respond to constituent complaints about issues that violate State and City Sanitary Codes (improper storage of trash, unshoveled sidewalks, overgrown weeds). We aim to respond to at least 80% of these constituent complaints within two business days.",
-    "calculated_at": "2026-12-22T05:15:53",
-    "target": 0.8,
-    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "week": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "month": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "quarter": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      }
-    }
-  },
-  "ON-TIME PERMIT REVIEWS": {
-    "title": "On-Time Permit Reviews",
-    "definition": "For construction permits that require Building and Zoning review, we measure the number of calendar days from when a review is created and assigned (once the permit has been submitted, the initial administrative reviews completed, and the fees have been paid) to the review result. Reviews completed in 30 or fewer calendar days (including weekends and holidays) are considered on-time, and we aim to complete 100% of reviews on-time.",
-    "calculated_at": "2026-12-22T05:15:54",
-    "target": 1.0,
-    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "week": {
-        "score": 0.76678445229682,
-        "numerator": 217,
-        "denominator": 283
-      },
-      "month": {
-        "score": 0.704781704781705,
-        "numerator": 678,
-        "denominator": 962
-      },
-      "quarter": {
-        "score": 0.699930216329379,
-        "numerator": 2006,
-        "denominator": 2866
-      }
-    }
-  },
-  "LIBRARY USERS": {
-    "title": "Library Users",
-    "definition": "If you use your library card to access a service through the Boston Public Library, such as to use a computer or to check out a book or e-book, you are considered an active library user. We want the number of active library users to increase.",
-    "calculated_at": "2026-12-22T05:15:48",
-    "target": null,
-    "metric_logic": "current_average / historical_average ",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": null,
-        "denominator": 12173.4444444444
-      },
-      "week": {
-        "score": 1.86893928626845,
-        "numerator": 22751.4285714286,
-        "denominator": 12173.4444444444
-      },
-      "month": {
-        "score": 1.91546090868648,
-        "numerator": 23728.9,
-        "denominator": 12388.0888888889
-      },
-      "quarter": {
-        "score": 1.88341979568853,
-        "numerator": 23670.1868131868,
-        "denominator": 12567.6638141809
-      }
-    }
-  },
-  "311 CALL CENTER PERFORMANCE": {
-    "title": "311 Call Center Performance",
-    "definition": "The 311 call center is the City's constituent service center, staffed by highly-trained representatives ready to help you with requests for non-emergency City services and information. We aim to have our live agents answer 311 calls within 30 seconds at least 95% of the time.",
-    "calculated_at": "2026-12-22T05:15:48",
-    "target": 0.95,
-    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
-    "scores": {
-      "day": {
-        "score": 1.03416435826408,
-        "numerator": 672,
-        "denominator": 684
-      },
-      "week": {
-        "score": 0.991922373501321,
-        "numerator": 3905,
-        "denominator": 4144
-      },
-      "month": {
-        "score": 0.999273962319875,
-        "numerator": 20301,
-        "denominator": 21385
-      },
-      "quarter": {
-        "score": 0.987422552806383,
-        "numerator": 64537,
-        "denominator": 68799
-      }
-    }
-  },
-  "BPS ATTENDANCE": {
-    "title": "Boston Public Schools Attendance",
-    "definition": "We aim for at least 95% of enrolled students to be in attendance every day across all Boston Public Schools during the school year.",
-    "calculated_at": "2026-12-22T05:15:50",
-    "target": 0.95,
-    "metric_logic": "average(sum(numerator_value)/sum(denominator_value))/target",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "week": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "month": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      },
-      "quarter": {
-        "score": null,
-        "numerator": null,
-        "denominator": null
-      }
-    }
-  },
-  "SHOOTINGS (TREND)": {
-    "title": "Shootings",
-    "definition": "Assault and battery (non-fatal) with a firearm. A CityScore greater than 1 indicates a decrease in shootings relative to the historical average.",
-    "calculated_at": "2026-12-22T05:15:51",
-    "target": null,
-    "metric_logic": "historical_average / current_average",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": 0.904761904761905,
-        "denominator": null
-      },
-      "week": {
-        "score": 2.11111111111111,
-        "numerator": 0.904761904761905,
-        "denominator": 0.428571428571429
-      },
-      "month": {
-        "score": 1.21759259259259,
-        "numerator": 0.730555555555556,
-        "denominator": 0.6
-      },
-      "quarter": {
-        "score": 1.45909090909091,
-        "numerator": 0.881868131868132,
-        "denominator": 0.604395604395604
-      }
-    }
-  },
-  "PART 1 CRIMES": {
-    "title": "Part 1 Crimes",
-    "definition": "Index crimes reported to the FBI for serious offenses, including aggravated assault, forcible rape, murder, robbery, arson, burglary, larceny-theft, and motor vehicle theft. In CityScore this metric excludes homicides, shootings and stabbings. A CityScore greater than 1 indicates a decrease in Part 1 Crimes relative to the historical average.",
-    "calculated_at": "2026-12-22T05:15:51",
-    "target": null,
-    "metric_logic": "historical_average / current_average",
-    "scores": {
-      "day": {
-        "score": null,
-        "numerator": 47.3809523809524,
-        "denominator": null
-      },
-      "week": {
-        "score": 2.21111111111111,
-        "numerator": 47.3809523809524,
-        "denominator": 21.4285714285714
-      },
-      "month": {
-        "score": 1.16016949152542,
-        "numerator": 45.6333333333333,
-        "denominator": 39.3333333333333
-      },
-      "quarter": {
-        "score": 1.19207863156009,
-        "numerator": 48.757326007326,
-        "denominator": 40.9010989010989
-      }
-    }
-  },
-  "STREETLIGHT ON-TIME %": {
-    "title": "Streetlight Outages On-Time %",
-    "definition": "The Public Works Department is tasked with repairing broken or malfunctioning streetlights. We aim to repair at least 80% of streetlight outages reported through 311 within 10 business days.",
-    "calculated_at": "2026-12-22T05:15:52",
+    "calculated_at": "2026-12-23T04:30:58",
     "target": 0.8,
     "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
     "scores": {
@@ -553,7 +466,36 @@
   "SIGN INSTALLATION ON-TIME %": {
     "title": "Sign Installation On-Time %",
     "definition": "The Transportation Department installs and maintains signs to provide clarity and safety on Boston's streets. We aim to fix damaged signs or install approved new signs within 30 calendar days at least 80% of the time.",
-    "calculated_at": "2026-12-22T05:15:53",
+    "calculated_at": "2026-12-23T04:30:58",
+    "target": 0.8,
+    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "week": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "month": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "quarter": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      }
+    }
+  },
+  "PARKS MAINTENANCE ON-TIME %": {
+    "title": "Parks Maintenance On-Time %",
+    "definition": "The primary tasks of parks maintenance include trash removal, grass cutting, field lining, and maintenance of fencing, benches, play equipment, irrigation; as well as graffiti removal. We aim to address at least 80% of park lighting requests within seven business days and all other parks maintenance requests within five business days.",
+    "calculated_at": "2026-12-23T04:30:59",
     "target": 0.8,
     "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
     "scores": {
@@ -582,7 +524,36 @@
   "TREE MAINTENANCE ON-TIME %": {
     "title": "Tree Maintenance On-Time %",
     "definition": "The tree maintenance division provides maintenance, including pruning and removal, to 38,000 street trees and 2600 acres of wooded parkland. We aim to perform maintenance on at least 80% of trees reported through 311 within 365 calendar days.",
-    "calculated_at": "2026-12-22T05:15:53",
+    "calculated_at": "2026-12-23T04:30:59",
+    "target": 0.8,
+    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "week": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "month": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "quarter": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      }
+    }
+  },
+  "CODE ENFORCEMENT ON-TIME %": {
+    "title": "Code Enforcement On-Time %",
+    "definition": "Public Works Code Enforcement Officers respond to constituent complaints about issues that violate State and City Sanitary Codes (improper storage of trash, unshoveled sidewalks, overgrown weeds). We aim to respond to at least 80% of these constituent complaints within two business days.",
+    "calculated_at": "2026-12-23T04:30:59",
     "target": 0.8,
     "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
     "scores": {
@@ -611,7 +582,7 @@
   "CODE ENFORCEMENT TRASH COLLECTION": {
     "title": "Code Enforcement Collection Within 24 Hours",
     "definition": "When our Public Works Code Enforcement officers issue violations for trash-related infractions like Illegal Dumping or Over-filling of Trash Barrels. They also create a 311 case for that trash to be picked up by our sanitation workers. We aim to collect that trash or debris within 24 hours at least 80% of the time.",
-    "calculated_at": "2026-12-22T05:15:53",
+    "calculated_at": "2026-12-23T04:30:59",
     "target": 0.8,
     "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
     "scores": {
@@ -637,17 +608,46 @@
       }
     }
   },
+  "ON-TIME PERMIT REVIEWS": {
+    "title": "On-Time Permit Reviews",
+    "definition": "For construction permits that require Building and Zoning review, we measure the number of calendar days from when a review is created and assigned (once the permit has been submitted, the initial administrative reviews completed, and the fees have been paid) to the review result. Reviews completed in 30 or fewer calendar days (including weekends and holidays) are considered on-time, and we aim to complete 100% of reviews on-time.",
+    "calculated_at": "2026-12-23T04:30:59",
+    "target": 1.0,
+    "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
+    "scores": {
+      "day": {
+        "score": null,
+        "numerator": null,
+        "denominator": null
+      },
+      "week": {
+        "score": 0.765957446808511,
+        "numerator": 216,
+        "denominator": 282
+      },
+      "month": {
+        "score": 0.704781704781705,
+        "numerator": 678,
+        "denominator": 962
+      },
+      "quarter": {
+        "score": 0.699930216329379,
+        "numerator": 2006,
+        "denominator": 2866
+      }
+    }
+  },
   "CITY SERVICES SATISFACTION SURVEYS": {
     "title": "Constituent Satisfaction Surveys",
     "definition": "If you provide an email address when making a 311 request, you will be notified when your case is closed and asked to rate your experience. We aim to average at least 4 out of 5 on our constituent satisfaction surveys.",
-    "calculated_at": "2026-12-22T05:15:54",
+    "calculated_at": "2026-12-23T04:31:00",
     "target": 4.0,
     "metric_logic": "sum(numerator_value)/sum(denominator_value)/target",
     "scores": {
       "day": {
-        "score": 0.25,
-        "numerator": 1,
-        "denominator": 1
+        "score": null,
+        "numerator": null,
+        "denominator": null
       },
       "week": {
         "score": 0.55,
