@@ -108,14 +108,14 @@
 
           <!-- Metrics info -->
           <div class="flex flex-col space-y-1 text-xs text-gray-500 lg:items-end">
-            <p>Metrics from Monday, December 28, 2026</p>
+            <p>Metrics from Tuesday, December 29, 2026</p>
             <p>Generated from
               <a href="https://docs.anthropic.com/en/docs/about-claude/models"
                 class="font-mono text-optimistic-blue hover:text-blue-600 transition-colors">
                 Claude (claude-haiku-4-5-20251001)
               </a>
             </p>
-            <p>Page rendered Tuesday, December 29, 2026 2:55am ET</p>
+            <p>Page rendered Wednesday, December 30, 2026 2:40am ET</p>
           </div>
         </div>
       </div>
@@ -168,7 +168,7 @@
 
     <footer class="mt-12 flex justify-between items-center border-t border-gray-200 pt-6">
       
-      <a href="2026-12-26.html"
+      <a href="2026-12-28.html"
         class="inline-flex items-center px-4 py-2 text-sm font-medium text-optimistic-blue hover:text-blue-600 transition-colors rounded-lg hover:bg-blue-50">
         <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
@@ -192,11 +192,11 @@
 
   <script>
     const markdown = `
-Boston's municipal services are showing mixed performance across the measured metrics, with notable strengths in emergency response and library engagement but challenges in permitting and some service delivery areas.
+Boston's municipal performance shows a mixed picture, with strong performance in library usage and crime reduction offset by challenges in permitting and emergency response times.
 
-Library usage continues to significantly outperform historical trends, with 21,168 weekly users compared to a historical average of 11,172 - nearly double the baseline. This strong performance is consistent across week (1.89x), month (1.92x), and quarter (1.88x) periods. Emergency services show generally solid performance: EMS response times are tracking slightly above target at 6.33 minutes median (target: 6 minutes), while Boston Fire response times are meeting expectations with 82.6% of calls answered within four minutes against an 90% target. Fire incidents have increased relative to historical averages, with 241.6 current weekly incidents versus 192.7 historically. The 311 call center is performing exceptionally well, answering 96.9% of calls within 30 seconds this week (target: 95%), and maintaining that excellence across all time periods. Crime metrics show improvement: shootings are down significantly at 1.89x the historical comparison, stabbings at 1.92x, and Part 1 crimes at 1.70x the historical rate - all indicating meaningful reductions in violent crime.
+Library usage is notably strong, with 21,447 weekly users representing 92% above historical averages, and this elevated usage pattern holds consistently across month (23,729 users) and quarter (23,670 users). Crime metrics show improvement across the board - shootings are down 47% compared to historical averages for the week, stabbings down 48%, and Part 1 crimes down 31% for the week. Homicides over the month show particularly strong improvement at nearly 3 times better than historical average.
 
-However, several areas require attention. Permit reviews are significantly underperforming with only 70.5% of construction permits completed within 30 days (target: 100%) in the most recent month. Constituent satisfaction with city services has declined to 77.8% of the target (3.1 out of 5 rating) this month, down from earlier periods. BPS attendance data is currently unavailable, likely due to the winter holiday break. Multiple Public Works metrics - including graffiti removal, pothole repair, streetlight outages, signal repair, sign installation, parks maintenance, tree maintenance, and code enforcement - lack recent data, limiting assessment of performance in these critical service areas.
+However, several service metrics are underperforming. The 311 Call Center fell short this week with 814 of 992 calls answered within 30 seconds (82% of target), and EMS response times are degrading, with median response of 6.34 minutes weekly against a 6-minute target. Boston Fire incidents remain elevated at 393 today compared to a 193-incident historical average, though this daily volatility improves to only 24% above average when viewed quarterly. Permit reviews are significantly behind schedule, with only 58% completed on-time today and 70% quarterly against the 100% target. Satisfaction survey feedback is below the 4.0 target across all periods, ranging from 3.1 to 3.4 on the rating scale.
       `;
 
     document.getElementById("content").innerHTML = marked.parse(markdown);
